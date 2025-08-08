@@ -1,0 +1,45 @@
+baseurl: https://example.com/
+title: Whiteplain
+theme: whiteplain
+languageCode: ja
+pygmentsCodefences: yes
+pygmentsUseClasses: yes
+pygmentsOptions: linenos=table
+copyright: '&copy; Copyright 2017 Foo Bar'
+params:
+  author:
+    name: Foo Bar
+    social:
+      - iclass: fa-brands fa-github
+        name: Custom social link1
+        url: https://example.com/whiteplain
+      - iclass: fa-brands fa-google
+        name: Custom social link2
+        url: https://example.com/whiteplain
+taxonomies:
+  category: categories
+  series: series
+  tag: tags
+menu:
+  footer:
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 1
+  main:
+    - identifier: categories
+      name: Categories
+      url: /categories/
+      weight: 1
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 2
+    - identifier: archives
+      name: Archives
+      url: /archives/
+      weight: 3
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 4
